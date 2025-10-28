@@ -1,0 +1,10 @@
+.home__section1 {
+  background: url('/imgs/sectiononebg.png');
+  background-size: cover;
+  overflow: hidden;
+  /* display: flex;
+  align-items: center;
+  justify-content: center; */
+  /* min-height: 600px; */
+  
+}
